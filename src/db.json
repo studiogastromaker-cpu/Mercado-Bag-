@@ -1,0 +1,997 @@
+{
+  "companies": [
+    {
+      "id": "baje",
+      "name": "Mercado Bagé",
+      "slug": "baje",
+      "logoUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAiJH6jIR79UEeCuW_0_Q3oOG1qNc4Zm6pDqt2Mjw5Z6RJ-lkghn7X6Xksx8ezPFj3Os0MsfK-Uxs9juyTaWY0RpwlnXTy67JxZ3kwobTP3UVfzvpFAZd42Mjz0F4IWDJrD6hyGg_RQTyIMFQZRhl2b0eCQ_8_J34-WGpLkvOlc3x5xQhzYM6txbRh3UiTAUe72vssta7bPe-17CS5xDYtV2MxrrlxmY0KMleoOdMg1w5oPhj0peroLSRnHGAy7q27nzYwWUrJuDsKO",
+      "whatsapp": "5553999041734",
+      "address": "R. 1500, 381 - Centro, Balneário Camboriú - SC, 88330-524",
+      "plan": "Ouro",
+      "billingStatus": "Adimplente",
+      "status": "Ativo",
+      "workingHours": {
+        "weekday": "08:30 - 01:00",
+        "weekend": "08:30 - 01:00",
+        "isOpen": true
+      },
+      "loyaltyPointsPerReal": 1,
+      "deliveryFee": 0,
+      "minFreeDelivery": 150
+    }
+  ],
+  "users": [
+    {
+      "id": "u1",
+      "email": "master@baje.com",
+      "name": "Master Supermercado",
+      "role": "master_admin",
+      "password": "123"
+    },
+    {
+      "id": "u2",
+      "email": "admin@baje.com",
+      "name": "Admin Mercado",
+      "role": "store_admin",
+      "tenantId": "baje",
+      "password": "123"
+    },
+    {
+      "id": "u3",
+      "email": "joao@gmail.com",
+      "name": "João Silva",
+      "role": "customer",
+      "tenantId": "baje",
+      "password": "123"
+    },
+    {
+      "id": "u_1781650967979",
+      "email": "studiogastromaker@gmail.com",
+      "name": "Antonia Juvenal do Carmo",
+      "role": "customer",
+      "tenantId": "baje",
+      "password": "300517"
+    }
+  ],
+  "customers": [
+    {
+      "id": "u3",
+      "name": "João Silva",
+      "email": "joao@gmail.com",
+      "phone": "(53) 99999-8888",
+      "tenantId": "baje",
+      "addresses": [
+        {
+          "id": "addr1",
+          "title": "Principal - Minha Casa",
+          "street": "Rua General Neto",
+          "number": "123",
+          "complement": "Apto 302",
+          "neighborhood": "Centro",
+          "city": "Bagé",
+          "state": "RS",
+          "zipCode": "96400-000",
+          "isDefault": true
+        },
+        {
+          "id": "addr2",
+          "title": "Trabalho",
+          "street": "Av. Marechal Floriano",
+          "number": "567",
+          "neighborhood": "Getúlio Vargas",
+          "city": "Bagé",
+          "state": "RS",
+          "zipCode": "96400-010",
+          "isDefault": false
+        }
+      ],
+      "loyaltyPoints": 150
+    },
+    {
+      "id": "u_1781650967979",
+      "name": "Antonia Juvenal do Carmo",
+      "email": "studiogastromaker@gmail.com",
+      "phone": "47999511263",
+      "tenantId": "baje",
+      "addresses": [],
+      "loyaltyPoints": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat_hortifruti",
+      "name": "Hortifruti",
+      "slug": "hortifruti",
+      "icon": "eco",
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuD4gMUsyJi7cH-7EYzw5UpdXjgven4U5nEglSDfmdTyPP_3cwrwSWtVhnPf2uFMUjpGE_tztlY4Tp4gZgAxgi76p1YUhzMETJIpB5G6E_z49-TvUXerseGcGquYgDjFf_343LzXMrDYAwD98d4AxCKV1kNmbFIaXgsW9lCKoSKTKl5JLrERpUyDH-mIPFuActJ0HbYhbqVJb88_qRqDuLtPPweG8l_2_nS_P4UOyT40mIW4bX1_TGq_zDybfIBcmdfWxrVN23FaVZEg",
+      "tenantId": "baje"
+    },
+    {
+      "id": "cat_laticinios",
+      "name": "Laticínios",
+      "slug": "laticinios",
+      "icon": "egg",
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDD49HWvrUy8yUxyGLb4-REKHUAEQfkTs2psuLMFEc9dfvdH8zco0OElpNvEqv_TxnAI7CflCIQHvuJ_sgwmihdcj6-X_XH4XzTgqZT9k2r6BlnCGr3fPZkk58c8N6TRt65de2ro0CaUkpSsMKd7vrsvgLJRYYxlmqt3aoMECRpYZm-6Gk7gIwtGdWRzL_9HmgrSe0Z8ulD3VeVCwlJcLc5lfOLGJx0GsqxiwNgmg3XqTwrI5sfAmgiQBDS_A1wikAUjx2UReeVZiK7",
+      "tenantId": "baje"
+    },
+    {
+      "id": "cat_padaria",
+      "name": "Padaria",
+      "slug": "padaria",
+      "icon": "bakery_dining",
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDkvvvh32I68VvVRALgStwHoR9DzqUtwhzTfcZCZbwQL4wpFixa1LVANfRgD6dUB2Ws0YKs79cE9aoWggJ1r9vL98QfPncB_zUYncBLVoAs42ikdJ9zPd1rk5voqalhMKHskGxkgVHA9FDRmmEROuaFSVpqicL8BOGO7OURAi0UuIIdIPYdmUWewUYiulyjq0svDaSf7cG8VK6VVoGQfxzeuhqVHNZDv9GmPR1se6s1XzvHFO4lQ929OGibCybWEMYgoqwbTF16dhAw",
+      "tenantId": "baje"
+    },
+    {
+      "id": "cat_acougue",
+      "name": "Açougue",
+      "slug": "acougue",
+      "icon": "restaurant",
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuCIKDSK914_IxQc_f2VpFUi9XRbzhonyuzUwVRMmh4KfGamB5QrGxpH43-VsKycS_2I1yjOb0aFkk-HCsY8Lzyr-LEop_JXJHcWmaJ0vRlUAuq0u1in6Fc_6_1lJeV225aCJS3_ZlhiZPPW54ORoOM4dxf-CKIzkPt5JwbNfDlh3y0sRh42XOzbRhp1iNlAvp0bI8jBZXWvTvdURX-7MeZ7YgXgYXrrMBZi5akFu0_GmPHu_q6Uwj-dOkW9ftH75Ay6nPd2RGszkOeq",
+      "tenantId": "baje"
+    },
+    {
+      "id": "cat_bebidas",
+      "name": "Bebidas",
+      "slug": "bebidas",
+      "icon": "local_bar",
+      "imageUrl": "https://images.unsplash.com/photo-1527960656-267993438318?auto=format&fit=crop&q=80&w=200",
+      "tenantId": "baje"
+    },
+    {
+      "id": "cat_limpeza",
+      "name": "Limpeza",
+      "slug": "limpeza",
+      "icon": "soap",
+      "imageUrl": "https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&q=80&w=200",
+      "tenantId": "baje"
+    },
+    {
+      "id": "cat_mercearia",
+      "name": "Mercearia",
+      "slug": "mercearia",
+      "icon": "kitchen",
+      "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&q=80&w=200",
+      "tenantId": "baje"
+    },
+    {
+      "id": "cat_higiene",
+      "name": "Higiene",
+      "slug": "higiene",
+      "icon": "sanitizer",
+      "imageUrl": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&q=80&w=200",
+      "tenantId": "baje"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod_morangos",
+      "name": "Morangos Orgânicos",
+      "categoryId": "cat_hortifruti",
+      "price": 14.9,
+      "description": "Morangos cultivados localmente sem pesticidas, frescos, saborosos e cheios de antioxidantes. Ideal para suas receitas.",
+      "unit": "Bandeja",
+      "weight": "250g",
+      "stock": 18,
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDrj-E9Ns4GgtPEOasgf7ajZnlKNDxAbJuFCHDPOP5noytNaBZp4l-J487gCROy1C7tLg7P7XsSezvmXHT2Q-dWp7gb2lZfAU_vf6UR0-f_U-KuChV1VVciZtUTtQz8caXtCWuXMsUxA-0NZTs6bBHJ1bAPPghE_ch61VupSO766MbKFYRWJfIOclRmJIi0gHABCppnrLhs_zQtUkcF1CVQeutGJ5TmFlsom_3L_-bgBzqPmuu6dwvEaeCJMYt5-UacwF1_uUprDfDo",
+      "tenantId": "baje",
+      "featured": true,
+      "isOrganic": true,
+      "lowStockLimit": 10
+    },
+    {
+      "id": "prod_alface_hidro",
+      "name": "Alface Hidropônica Orgânica",
+      "categoryId": "cat_hortifruti",
+      "price": 4.9,
+      "description": "Alface produzida em sistema hidropônico livre de impurezas. Super crocante e saudável.",
+      "unit": "Unidade",
+      "weight": "250g aprox.",
+      "stock": 25,
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuCvOG6NaD0EmpJhsAAxLvVSqXYTeka61WV-ynfg3TsTKiKokpMwbYY66mUpepgnE930uFEBgq7W3uo-VB2sBbE4A_wXM-FcyI22e-eHF3Odg0FkklDrcm9n9v3-UiaoniyS98QIa6fsEAe1Tqk8Euj1F-yXOutgrFSFkhuMa6ltVWKAX90pBiA6ndqCXBDe_9z1SbOfOaF7Trnff0mI1BTjdmsx_niOMDdgdF0b8uRzdb_ytiWNDDg1-_KN-3kqVvUQQoHQxs_YZvn8",
+      "tenantId": "baje",
+      "featured": true,
+      "isOrganic": true,
+      "lowStockLimit": 8
+    },
+    {
+      "id": "prod_laranja_pera",
+      "name": "Laranja Pêra Selecionada",
+      "categoryId": "cat_hortifruti",
+      "price": 13.8,
+      "description": "Laranjas doces ideais para suco e lanches diários. Selecionadas com critério.",
+      "unit": "Saco 1kg",
+      "weight": null,
+      "stock": 30,
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuADZS7O90lfP_BMm10VQr-pja8f2kOXJYCBBVDycmL7xHtetRyNv4cIpdMMo9cuRJkMwt1x2_GTwGV571zMiawAVAfosQE9LYwNXu-LBkzWPO0gwvZ2pULp9YGPJKcuSk62YXzmkJ3oR5Aalu7_Gg2F9tKQn2frwGjddFPYLSxpgXueSr8I-JQ51Ywowr-0FwtuoXd7V0DwtMFztV52C8mLZ590qMvtatZsaz0Ot1lFN0cgesrVpmP8YcZ-nGJbe1dhuhjdkQJrLqTi",
+      "tenantId": "baje",
+      "featured": true,
+      "isOrganic": false,
+      "lowStockLimit": 12
+    },
+    {
+      "id": "prod_leite_fazenda",
+      "name": "Leite da Fazenda",
+      "categoryId": "cat_laticinios",
+      "price": 7.5,
+      "description": "Leite tipo A integral, engarrafado em vidro para maior pureza e preservação do sabor original.",
+      "unit": "Tipo A - 1L",
+      "weight": null,
+      "stock": 15,
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuChLmB4sm12TBTj9jTv_Ny7DGyHIT7lejZZaIVsMRh9sb6kBN4R8W8EwYSoEG_QZ6XEZEENE6IRJzIb4nVEoCD8oGV98laq7fpPSNhhzTznaKWEqcphE5IwDYwE3LswXdfW-vWL1nBd5NoUNBq9ieqP1Vy5Kv5GNlaPvJCppGQjdVliVR9ZMGu-Ayzv3UTHQCd7zmm7JhK_sJ8urhfTqCYEtfmE2Bw4rnhrAgcWbPb4EMVzfIKFdcvczbk51ie7SPBKJiqWruGFeR2Y",
+      "tenantId": "baje",
+      "featured": true,
+      "isOrganic": false,
+      "lowStockLimit": 5
+    },
+    {
+      "id": "prod_sourdough",
+      "name": "Sourdough Artesanal",
+      "categoryId": "cat_padaria",
+      "price": 18.9,
+      "description": "Pão de fermentação natural com casca crocante e miolo super alvéolo. Assado fresco diariamente.",
+      "unit": "Produção Própria",
+      "weight": "500g",
+      "stock": 10,
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAGbbMFrJIbTN_0XkDsjbLEDq4-45ZAbcYdys8IuimdUiX8RQp3rpiU_uU9Yn_FbNLXVslRmhfH80ZURhk2uTyjtXjXQbRizKoYksbohNeN_1WszNeVknLhPO-iGhUwUsw4E3ox6bn8rnDV9iWi8ubh-3atowH0sjQiE7kMbYGgaOTtyivNGQAQIH5tKKRZ4C2ukjvsijnh5HbE9h6pklqyPBjRnOzVs8uq1wHVxdzXeKiRyJnSfAHmS1a5Nwj_oounVIIUhfXHukJq",
+      "tenantId": "baje",
+      "featured": true,
+      "lowStockLimit": 5
+    },
+    {
+      "id": "prod_cafe_especial",
+      "name": "Café Especial Bagé",
+      "categoryId": "cat_padaria",
+      "price": 32,
+      "description": "Grãos de café 100% arábica torrados e moídos à perfeição. Sabor e aroma incomparáveis de Bagé.",
+      "unit": "Moído",
+      "weight": "500g",
+      "stock": 5,
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuCAzfSMgAYgWLRIx9U63VShHZLyGhCVkDT8kNf2fGLRJe2KX2XJ4CJMYFvV34xOzMBSVes7swdTMq2Jt_68fb91aFWWy8VUiDbuhjtAZHmjR_viQ7c6s1mqDw2ACGnZm3l1m2yjrmfS6AG3l0THjWzywoOpZ3z1I_-0apZ306415RvwBL0TC3CyDKaTX4F-jYYWdhM5bqOKUeEaRSqS2i1M_lVQOvHLVblumoOQLx-9nqVOcqG7T_bzl_x054yraAki8Vi3lWn4kS_6",
+      "tenantId": "baje",
+      "featured": true,
+      "lowStockLimit": 6
+    },
+    {
+      "id": "prod_tomate_cereja",
+      "name": "Tomate Cereja Orgânico",
+      "categoryId": "cat_hortifruti",
+      "price": 8.5,
+      "description": "Tomatinhos doces cultivados de forma orgânica e colhidos na hora.",
+      "unit": "Bandeja",
+      "weight": "200g",
+      "stock": 3,
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAtqWUxaSDz-SYOl7em_1-IM2FbI3JiREy1UwpmEAH_xCjhFRdeyq_I3E0DRDjJ5u9XMuSOu6LT9GKZJwSrk76mILDlM796DIYTbyIjN-FKaE8WgduJmOQkW6JRW_9tpvox3Qgn_X6ITdMRjNy24Gg-lEyt8rOsKobuCdmzTOIHaSKDIIqcM9YIH7LAoQUinROuttVDyduab57x7CecsA-7c0p3wC5e-2JYa-NQTXjDvRbPQCp0UWhT2aWmXF6QB3vIT6aI3f4Z31Lm",
+      "tenantId": "baje",
+      "isOrganic": true,
+      "lowStockLimit": 5
+    },
+    {
+      "id": "prod_alface_crespa",
+      "name": "Alface Crespa",
+      "categoryId": "cat_hortifruti",
+      "price": 3.5,
+      "description": "Folhas de alface crespa frescas, ricas em fibras e excelente para saladas.",
+      "unit": "Unidade",
+      "weight": "300g aprox.",
+      "stock": 14,
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDYairkJbiysy8cdCPQ7SfeVpkUqMGTjxJDgD3hq0oGRG5VfXHp1iNb5eKusqix1MDhN8ZGxiuhEhZbvg05Y3AIh80O5tkojo-njtmXCwssODIdKX1bpljv5MGI5XZ9vpgFVhn7amQxnjyftRnhO7zZI-ae6z5Yel-ymZLcEuKtV1AqGA10SRqWFvdEQXlIhP19xLM6eOcTIAlKcW2SOEoYoERdtJI2mZKUQenUoHRgqxcuCPcI-xt4VZO-0sO9Kvsd_9oNIFSDvNMs",
+      "tenantId": "baje",
+      "lowStockLimit": 5
+    },
+    {
+      "id": "prod_leite_integral",
+      "name": "Leite Integral 1L",
+      "categoryId": "cat_laticinios",
+      "price": 5.9,
+      "description": "Leite UHT Integral, nutritivo e ideal para toda a família.",
+      "unit": "Unidade",
+      "weight": "1L",
+      "stock": 12,
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDD49HWvrUy8yUxyGLb4-REKHUAEQfkTs2psuLMFEc9dfvdH8zco0OElpNvEqv_TxnAI7CflCIQHvuJ_sgwmihdcj6-X_XH4XzTgqZT9k2r6BlnCGr3fPZkk58c8N6TRt65de2ro0CaUkpSsMKd7vrsvgLJRYYxlmqt3aoMECRpYZm-6Gk7gIwtGdWRzL_9HmgrSe0Z8ulD3VeVCwlJcLc5lfOLGJx0GsqxiwNgmg3XqTwrI5sfAmgiQBDS_A1wikAUjx2UReeVZiK7",
+      "tenantId": "baje",
+      "lowStockLimit": 20
+    },
+    {
+      "id": "prod_queijo_minas",
+      "name": "Queijo Minas Frescal",
+      "categoryId": "cat_laticinios",
+      "price": 21.9,
+      "description": "Queijo fresco e leve, ideal para receitas, lanches ou café da manhã regional super saudável.",
+      "unit": "Peça de 500g",
+      "weight": "500g",
+      "stock": 15,
+      "imageUrl": "https://images.unsplash.com/photo-1528256015116-7c0ef94c7edf?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 5
+    },
+    {
+      "id": "prod_iogurte_nat",
+      "name": "Iogurte Natural Integral",
+      "categoryId": "cat_laticinios",
+      "price": 5.5,
+      "description": "Cremoso e sem adição de açúcares artificiais, feito com leite fresco da bacia leiteira regional.",
+      "unit": "Copo",
+      "weight": "170g",
+      "stock": 32,
+      "imageUrl": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 10
+    },
+    {
+      "id": "prod_manteiga_extra",
+      "name": "Manteiga Extra com Sal",
+      "categoryId": "cat_laticinios",
+      "price": 12.9,
+      "description": "Manteiga extra cremosa batida à moda da fazenda gaúcha, sabor de alta qualidade na torrada.",
+      "unit": "Pote",
+      "weight": "200g",
+      "stock": 24,
+      "imageUrl": "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 8
+    },
+    {
+      "id": "prod_pao_queijo",
+      "name": "Pão de Queijo Campestre",
+      "categoryId": "cat_padaria",
+      "price": 14.5,
+      "description": "Pão de queijo quentinho com queijo colonial legítimo, super macio por dentro.",
+      "unit": "Porção de 300g",
+      "weight": "300g",
+      "stock": 12,
+      "imageUrl": "https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 5
+    },
+    {
+      "id": "prod_bolo_fuba",
+      "name": "Bolo de Fubá com Goiabada",
+      "categoryId": "cat_padaria",
+      "price": 16.0,
+      "description": "Bolo fofinho caseiro com generosos pedaços de goiabada cascão derretidos na massa.",
+      "unit": "Unidade Inteira",
+      "weight": "400g",
+      "stock": 8,
+      "imageUrl": "https://images.unsplash.com/photo-1605697040924-852290f6e0d5?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 3
+    },
+    {
+      "id": "prod_croissant",
+      "name": "Croissant de Manteiga Folhado",
+      "categoryId": "cat_padaria",
+      "price": 8.9,
+      "description": "Massa folhada super leve, crocante por fora e aerada por dentro, feita artesanalmente.",
+      "unit": "Unidade",
+      "weight": "80g",
+      "stock": 18,
+      "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 6
+    },
+    {
+      "id": "prod_picanha",
+      "name": "Picanha Premium Gaúcha",
+      "categoryId": "cat_acougue",
+      "price": 84.9,
+      "description": "Corte de picanha com capa de gordura perfeita e marmoreio ideal, selecionada para churrasco.",
+      "unit": "Quilo",
+      "weight": "1kg",
+      "stock": 15,
+      "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 4,
+      "featured": true
+    },
+    {
+      "id": "prod_file_mignon",
+      "name": "Filé Mignon Bovino Limpo",
+      "categoryId": "cat_acougue",
+      "price": 68.9,
+      "description": "O corte mais macio do boi, limpo e pronto para escalopes, bifes altos ou estrogonofe.",
+      "unit": "Quilo",
+      "weight": "1kg",
+      "stock": 10,
+      "imageUrl": "https://images.unsplash.com/photo-1603048588665-791ca8aea617?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 3
+    },
+    {
+      "id": "prod_alcatra_suina",
+      "name": "Alcatra Suína Temperada",
+      "categoryId": "cat_acougue",
+      "price": 28.5,
+      "description": "Carne suína macia temperada com ervas finas e limão, ideal para grelhar ou assar na hora.",
+      "unit": "Quilo",
+      "weight": "1kg",
+      "stock": 22,
+      "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 5
+    },
+    {
+      "id": "prod_peito_frango",
+      "name": "Peito de Frango Resfriado",
+      "categoryId": "cat_acougue",
+      "price": 18.9,
+      "description": "Filés de peito de frango limpos e bem cortados, livres de conservantes e resfriados na hora.",
+      "unit": "Bandeja",
+      "weight": "1kg",
+      "stock": 35,
+      "imageUrl": "https://images.unsplash.com/photo-1604503468506-a8da13d82791?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 8
+    },
+    {
+      "id": "prod_linguica_camp",
+      "name": "Linguiça Campeira de Bagé",
+      "categoryId": "cat_acougue",
+      "price": 24.9,
+      "description": "Linguiça campeira pura de porco condimentada no ponto, feita artesanalmente nos pampas.",
+      "unit": "Pacote",
+      "weight": "800g",
+      "stock": 18,
+      "imageUrl": "https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 5,
+      "featured": true
+    },
+    {
+      "id": "prod_suco_uva",
+      "name": "Suco de Uva Integral de Bagé",
+      "categoryId": "cat_bebidas",
+      "price": 15.9,
+      "description": "Suco 100% uva tinta, sem conservantes ou adição de açúcares, produzido na microrregião de Bagé.",
+      "unit": "Garrafa de Vidro",
+      "weight": "1L",
+      "stock": 25,
+      "imageUrl": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 10
+    },
+    {
+      "id": "prod_cerveja_art",
+      "name": "Cerveja Artesanal IPA Bagé",
+      "categoryId": "cat_bebidas",
+      "price": 14.5,
+      "description": "Cerveja artesanal estilo India Pale Ale, aromática e encorpada, de cervejaria tradicional de Bagé.",
+      "unit": "Garrafa",
+      "weight": "500ml",
+      "stock": 40,
+      "imageUrl": "https://images.unsplash.com/photo-1563227812-0ea4c22e6cc8?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 12
+    },
+    {
+      "id": "prod_vinho_tannat",
+      "name": "Vinto Tinto Tannat Regional",
+      "categoryId": "cat_bebidas",
+      "price": 49.9,
+      "description": "Uvas Tannat colhidas na região da Campanha Gaúcha, vinho encorpado perfeito para acompanhar carnes.",
+      "unit": "Garrafa Premium",
+      "weight": "750ml",
+      "stock": 20,
+      "imageUrl": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 5,
+      "featured": true
+    },
+    {
+      "id": "prod_agua_gas",
+      "name": "Água Mineral com Gás Fonte",
+      "categoryId": "cat_bebidas",
+      "price": 2.9,
+      "description": "Água mineralizada puríssima, gaseificada na medida para maior refrescância no seu dia.",
+      "unit": "Garrafa de Pet",
+      "weight": "500ml",
+      "stock": 100,
+      "imageUrl": "https://images.unsplash.com/photo-1608885898957-a599fb1b4670?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 20
+    },
+    {
+      "id": "prod_guarana_refri",
+      "name": "Refrigerante Guaraná Pampeano",
+      "categoryId": "cat_bebidas",
+      "price": 7.9,
+      "description": "O clássico guaraná gelado que todo gaúcho adora, ideal para acompanhar os almoços de domingo.",
+      "unit": "Garrafa Pet",
+      "weight": "2L",
+      "stock": 60,
+      "imageUrl": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 15
+    },
+    {
+      "id": "prod_detergente_coco",
+      "name": "Detergente Concentrado de Côco",
+      "categoryId": "cat_limpeza",
+      "price": 3.5,
+      "description": "Fórmula concentrada suave para as mãos e implacável para retirar a gordura das louças.",
+      "unit": "Frasco",
+      "weight": "500ml",
+      "stock": 50,
+      "imageUrl": "https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 10
+    },
+    {
+      "id": "prod_sabao_liquido",
+      "name": "Sabão Líquido Ativo Premium",
+      "categoryId": "cat_limpeza",
+      "price": 29.9,
+      "description": "Sabão líquido de alta performance, protege as cores e remove manchas profundas da roupa.",
+      "unit": "Galão 2L",
+      "weight": "2L",
+      "stock": 20,
+      "imageUrl": "https://images.unsplash.com/photo-1545241047-6083a3684587?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 4
+    },
+    {
+      "id": "prod_desinfetante",
+      "name": "Desinfetante Perfumado Lavanda",
+      "categoryId": "cat_limpeza",
+      "price": 8.9,
+      "description": "Elimina germes e bactérias deixando um delicioso e duradouro perfume de lavanda campestre.",
+      "unit": "Frasco",
+      "weight": "1L",
+      "stock": 35,
+      "imageUrl": "https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 8
+    },
+    {
+      "id": "prod_amaciante",
+      "name": "Amaciante Toque Macio Algodão",
+      "categoryId": "cat_limpeza",
+      "price": 14.9,
+      "description": "Facilita o passar das roupas e deixa as fibras extremamente macias e suavemente perfumadas.",
+      "unit": "Frasco de 1.5L",
+      "weight": "1.5L",
+      "stock": 24,
+      "imageUrl": "https://images.unsplash.com/photo-1583947215259?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 5
+    },
+    {
+      "id": "prod_esponjas",
+      "name": "Esponjas Dupla Face (Pote c/3)",
+      "categoryId": "cat_limpeza",
+      "price": 4.2,
+      "description": "Esponjas de alta durabilidade e tecnologia antibactéria para a limpeza suave ou pesada.",
+      "unit": "Pacote c/ 3 un",
+      "weight": "3 unidades",
+      "stock": 45,
+      "imageUrl": "https://images.unsplash.com/photo-1583947215259?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 10
+    },
+    {
+      "id": "prod_arroz",
+      "name": "Arroz Agulhinha Tipo 1 Nobre",
+      "categoryId": "cat_mercearia",
+      "price": 8.9,
+      "description": "Arroz gaúcho tipo agulhinha selecionado, fica sempre soltinho e super saboroso.",
+      "unit": "Pacote",
+      "weight": "1kg",
+      "stock": 120,
+      "imageUrl": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 30,
+      "featured": true
+    },
+    {
+      "id": "prod_feijao",
+      "name": "Feijão Preto Selecionado Extra",
+      "categoryId": "cat_mercearia",
+      "price": 7.9,
+      "description": "Grãos de feijão preto novos, de rápido cozimento, rendendo um caldo grosso e muito rico.",
+      "unit": "Pacote",
+      "weight": "1kg",
+      "stock": 90,
+      "imageUrl": "https://images.unsplash.com/photo-1551462147-ff29053bfc14?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 25,
+      "featured": true
+    },
+    {
+      "id": "prod_azeite",
+      "name": "Azeite de Oliva Extra Virgem",
+      "categoryId": "cat_mercearia",
+      "price": 34.9,
+      "description": "Prensado a frio com acidez máxima de 0.2%, perfeito para finalização de pratos e saladas frescas.",
+      "unit": "Garrafa de Vidro",
+      "weight": "500ml",
+      "stock": 30,
+      "imageUrl": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 5
+    },
+    {
+      "id": "prod_espaguete",
+      "name": "Macarrão Espaguete com Ovos",
+      "categoryId": "cat_mercearia",
+      "price": 5.5,
+      "description": "Massa grano duro leve produzida com ovos frescos, corte espaguete de cozimento rápido.",
+      "unit": "Pacote de 500g",
+      "weight": "500g",
+      "stock": 110,
+      "imageUrl": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 20
+    },
+    {
+      "id": "prod_acucar",
+      "name": "Açúcar Demerara Natural",
+      "categoryId": "cat_mercearia",
+      "price": 6.9,
+      "description": "Cristais adocicados preservados em estado natural com nutrientes minerais preservados.",
+      "unit": "Pacote",
+      "weight": "1kg",
+      "stock": 40,
+      "imageUrl": "https://images.unsplash.com/photo-1581447101795-7fd298501815?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 10
+    },
+    {
+      "id": "prod_sabonete",
+      "name": "Sabonete Hidratante de Lavanda",
+      "categoryId": "cat_higiene",
+      "price": 3.9,
+      "description": "Enriquecido com manteiga de karité e essência natural de lavanda para banhos relaxantes.",
+      "unit": "Unidade em Barra",
+      "weight": "90g",
+      "stock": 80,
+      "imageUrl": "https://images.unsplash.com/photo-1607006342411-91f11f0578f?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 15
+    },
+    {
+      "id": "prod_creme_dental",
+      "name": "Creme Dental Proteção Total",
+      "categoryId": "cat_higiene",
+      "price": 5.9,
+      "description": "Prevenção ativa anticáries com hálito fresco prolongado e proteção dos dentes por 12h.",
+      "unit": "Tubete",
+      "weight": "90g",
+      "stock": 65,
+      "imageUrl": "https://images.unsplash.com/photo-1559591937-e620a51be3b4?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 10
+    },
+    {
+      "id": "prod_shampoo",
+      "name": "Shampoo de Nutrição Ativa",
+      "categoryId": "cat_higiene",
+      "price": 18.9,
+      "description": "Shampoo rico em óleos naturais para brilho e maciez exuberantes desde o primeiro uso.",
+      "unit": "Frasco",
+      "weight": "400ml",
+      "stock": 25,
+      "imageUrl": "https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 5
+    },
+    {
+      "id": "prod_desodorante",
+      "name": "Desodorante Roll-on Sensitive",
+      "categoryId": "cat_higiene",
+      "price": 10.9,
+      "description": "Fórmula suave sem álcool para peles delicadas, garantindo proteção seca anti-odores.",
+      "unit": "Frasco Roll-on",
+      "weight": "50ml",
+      "stock": 32,
+      "imageUrl": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 6
+    },
+    {
+      "id": "prod_papel_higienico",
+      "name": "Papel Higiênico Premium Duplo",
+      "categoryId": "cat_higiene",
+      "price": 21.9,
+      "description": "Papel folha dupla de alta absorção e ultra maciez. Embalagem econômica inteligente.",
+      "unit": "Fardo com 12 rolos",
+      "weight": "Leve 12 Pague 11",
+      "stock": 45,
+      "imageUrl": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=300",
+      "tenantId": "baje",
+      "lowStockLimit": 8,
+      "featured": true
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord_9402",
+      "number": "#9402",
+      "tenantId": "baje",
+      "customerId": "u3",
+      "customerName": "Maria Silva",
+      "customerPhone": "(53) 99876-5432",
+      "deliveryAddress": {
+        "id": "addr_maria",
+        "title": "Principal",
+        "street": "Rua Marechal Deodoro",
+        "number": "456",
+        "neighborhood": "Centro",
+        "city": "Bagé",
+        "state": "RS",
+        "zipCode": "96400-000",
+        "isDefault": true
+      },
+      "items": [
+        {
+          "productId": "prod_morangos",
+          "name": "Morangos Orgânicos",
+          "price": 14.9,
+          "quantity": 12,
+          "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDrj-E9Ns4GgtPEOasgf7ajZnlKNDxAbJuFCHDPOP5noytNaBZp4l-J487gCROy1C7tLg7P7XsSezvmXHT2Q-dWp7gb2lZfAU_vf6UR0-f_U-KuChV1VVciZtUTtQz8caXtCWuXMsUxA-0NZTs6bBHJ1bAPPghE_ch61VupSO766MbKFYRWJfIOclRmJIi0gHABCppnrLhs_zQtUkcF1CVQeutGJ5TmFlsom_3L_-bgBzqPmuu6dwvEaeCJMYt5-UacwF1_uUprDfDo"
+        },
+        {
+          "productId": "prod_cafe_especial",
+          "name": "Café Especial Bagé",
+          "price": 32,
+          "quantity": 2,
+          "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuCAzfSMgAYgWLRIx9U63VShHZLyGhCVkDT8kNf2fGLRJe2KX2XJ4CJMYFvV34xOzMBSVes7swdTMq2Jt_68fb91aFWWy8VUiDbuhjtAZHmjR_viQ7c6s1mqDw2ACGnZm3l1m2yjrmfS6AG3l0THjWzywoOpZ3z1I_-0apZ306415RvwBL0TC3CyDKaTX4F-jYYWdhM5bqOKUeEaRSqS2i1M_lVQOvHLVblumoOQLx-9nqVOcqG7T_bzl_x054yraAki8Vi3lWn4kS_6"
+        }
+      ],
+      "subtotal": 242.8,
+      "deliveryFee": 2.2,
+      "discount": 0,
+      "total": 245,
+      "paymentMethod": "Pix",
+      "status": "saiu_entrega",
+      "notes": "Entregar em mãos para o porteiro",
+      "createdAt": "2026-06-16T15:48:26-07:00",
+      "statusHistory": [
+        {
+          "status": "novo",
+          "updatedAt": "2026-06-16T15:48:26-07:00"
+        },
+        {
+          "status": "separando",
+          "updatedAt": "2026-06-16T15:50:00-07:00"
+        },
+        {
+          "status": "saiu_entrega",
+          "updatedAt": "2026-06-16T15:52:00-07:00"
+        }
+      ]
+    },
+    {
+      "id": "ord_9401",
+      "number": "#9401",
+      "tenantId": "baje",
+      "customerId": "u3",
+      "customerName": "João Santos",
+      "customerPhone": "(53) 98765-4321",
+      "deliveryAddress": {
+        "id": "addr_joao_s",
+        "title": "Principal",
+        "street": "Rua Bento Gonçalves",
+        "number": "789",
+        "neighborhood": "Passo das Pedras",
+        "city": "Bagé",
+        "state": "RS",
+        "zipCode": "96408-000",
+        "isDefault": true
+      },
+      "items": [
+        {
+          "productId": "prod_laranja_pera",
+          "name": "Laranja Pêra Selecionada",
+          "price": 13.8,
+          "quantity": 4,
+          "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuADZS7O90lfP_BMm10VQr-pja8f2kOXJYCBBVDycmL7xHtetRyNv4cIpdMMo9cuRJkMwt1x2_GTwGV571zMiawAVAfosQE9LYwNXu-LBkzWPO0gwvZ2pULp9YGPJKcuSk62YXzmkJ3oR5Aalu7_Gg2F9tKQn2frwGjddFPYLSxpgXueSr8I-JQ51Ywowr-0FwtuoXd7V0DwtMFztV52C8mLZ590qMvtatZsaz0Ot1lFN0cgesrVpmP8YcZ-nGJbe1dhuhjdkQJrLqTi"
+        },
+        {
+          "productId": "prod_sourdough",
+          "name": "Sourdough Artesanal",
+          "price": 18.9,
+          "quantity": 1,
+          "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAGbbMFrJIbTN_0XkDsjbLEDq4-45ZAbcYdys8IuimdUiX8RQp3rpiU_uU9Yn_FbNLXVslRmhfH80ZURhk2uTyjtXjXQbRizKoYksbohNeN_1WszNeVknLhPO-iGhUwUsw4E3ox6bn8rnDV9iWi8ubh-3atowH0sjQiE7kMbYGgaOTtyivNGQAQIH5tKKRZ4C2ukjvsijnh5HbE9h6pklqyPBjRnOzVs8uq1wHVxdzXeKiRyJnSfAHmS1a5Nwj_oounVIIUhfXHukJq"
+        }
+      ],
+      "subtotal": 74.1,
+      "deliveryFee": 15.4,
+      "discount": 0,
+      "total": 89.5,
+      "paymentMethod": "Cartão de Crédito",
+      "status": "separando",
+      "notes": "",
+      "createdAt": "2026-06-16T15:41:26-07:00",
+      "statusHistory": [
+        {
+          "status": "novo",
+          "updatedAt": "2026-06-16T15:41:26-07:00"
+        },
+        {
+          "status": "separando",
+          "updatedAt": "2026-06-16T15:45:00-07:00"
+        }
+      ]
+    },
+    {
+      "id": "ord_9400",
+      "number": "#9400",
+      "tenantId": "baje",
+      "customerId": "u3",
+      "customerName": "Ana Oliveira",
+      "customerPhone": "(53) 99123-4567",
+      "deliveryAddress": {
+        "id": "addr_ana",
+        "title": "Principal",
+        "street": "Rua Gomes Carneiro",
+        "number": "890",
+        "neighborhood": "Centro",
+        "city": "Bagé",
+        "state": "RS",
+        "zipCode": "96400-050",
+        "isDefault": true
+      },
+      "items": [
+        {
+          "productId": "prod_leite_fazenda",
+          "name": "Leite da Fazenda",
+          "price": 7.5,
+          "quantity": 22,
+          "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuChLmB4sm12TBTj9jTv_Ny7DGyHIT7lejZZaIVsMRh9sb6kBN4R8W8EwYSoEG_QZ6XEZEENE6IRJzIb4nVEoCD8oGV98laq7fpPSNhhzTznaKWEqcphE5IwDYwE3LswXdfW-vWL1nBd5NoUNBq9ieqP1Vy5Kv5GNlaPvJCppGQjdVliVR9ZMGu-Ayzv3UTHQCd7zmm7JhK_sJ8urhfTqCYEtfmE2Bw4rnhrAgcWbPb4EMVzfIKFdcvczbk51ie7SPBKJiqWruGFeR2Y"
+        }
+      ],
+      "subtotal": 165,
+      "deliveryFee": 0,
+      "discount": 0,
+      "total": 165,
+      "paymentMethod": "Dinheiro",
+      "status": "novo",
+      "notes": "Levar troco para R$ 200",
+      "createdAt": "2026-06-16T15:35:26-07:00",
+      "statusHistory": [
+        {
+          "status": "novo",
+          "updatedAt": "2026-06-16T15:35:26-07:00"
+        }
+      ]
+    },
+    {
+      "id": "ord_9399",
+      "number": "#9399",
+      "tenantId": "baje",
+      "customerId": "u3",
+      "customerName": "Roberto Lima",
+      "customerPhone": "(53) 99111-2222",
+      "deliveryAddress": {
+        "id": "addr_roberto",
+        "title": "Principal",
+        "street": "Rua Marechal Floriano",
+        "number": "112",
+        "neighborhood": "Centro",
+        "city": "Bagé",
+        "state": "RS",
+        "zipCode": "96400-000",
+        "isDefault": true
+      },
+      "items": [
+        {
+          "productId": "prod_alface_hidro",
+          "name": "Alface Hidropônica Orgânica",
+          "price": 4.9,
+          "quantity": 8,
+          "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuCvOG6NaD0EmpJhsAAxLvVSqXYTeka61WV-ynfg3TsTKiKokpMwbYY66mUpepgnE930uFEBgq7W3uo-VB2sBbE4A_wXM-FcyI22e-eHF3Odg0FkklDrcm9n9v3-UiaoniyS98QIa6fsEAe1Tqk8Euj1F-yXOutgrFSFkhuMa6ltVWKAX90pBiA6ndqCXBDe_9z1SbOfOaF7Trnff0mI1BTjdmsx_niOMDdgdF0b8uRzdb_ytiWNDDg1-_KN-3kqVvUQQoHQxs_YZvn8"
+        }
+      ],
+      "subtotal": 39.2,
+      "deliveryFee": 5,
+      "discount": 0,
+      "total": 44.2,
+      "paymentMethod": "Pix",
+      "status": "entregue",
+      "notes": "",
+      "createdAt": "2026-06-16T15:28:26-07:00",
+      "statusHistory": [
+        {
+          "status": "novo",
+          "updatedAt": "2026-06-16T15:28:26-07:00"
+        },
+        {
+          "status": "separando",
+          "updatedAt": "2026-06-16T15:30:00-07:00"
+        },
+        {
+          "status": "saiu_entrega",
+          "updatedAt": "2026-06-16T15:40:00-07:00"
+        },
+        {
+          "status": "entregue",
+          "updatedAt": "2026-06-16T15:52:00-07:00"
+        }
+      ]
+    },
+    {
+      "id": "ord_9398",
+      "number": "#9398",
+      "tenantId": "baje",
+      "customerId": "u3",
+      "customerName": "Carla Dias",
+      "customerPhone": "(53) 98456-7890",
+      "deliveryAddress": {
+        "id": "addr_carla",
+        "title": "Trabalho",
+        "street": "Av. Sete de Setembro",
+        "number": "1300",
+        "neighborhood": "Centro",
+        "city": "Bagé",
+        "state": "RS",
+        "zipCode": "96400-000",
+        "isDefault": true
+      },
+      "items": [
+        {
+          "productId": "prod_sourdough",
+          "name": "Sourdough Artesanal",
+          "price": 18.9,
+          "quantity": 15,
+          "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAGbbMFrJIbTN_0XkDsjbLEDq4-45ZAbcYdys8IuimdUiX8RQp3rpiU_uU9Yn_FbNLXVslRmhfH80ZURhk2uTyjtXjXQbRizKoYksbohNeN_1WszNeVknLhPO-iGhUwUsw4E3ox6bn8rnDV9iWi8ubh-3atowH0sjQiE7kMbYGgaOTtyivNGQAQIH5tKKRZ4C2ukjvsijnh5HbE9h6pklqyPBjRnOzVs8uq1wHVxdzXeKiRyJnSfAHmS1a5Nwj_oounVIIUhfXHukJq"
+        }
+      ],
+      "subtotal": 283.5,
+      "deliveryFee": 0,
+      "discount": 10,
+      "total": 273.5,
+      "paymentMethod": "Cartão de Débito",
+      "status": "separando",
+      "notes": "Ligar ao chegar",
+      "createdAt": "2026-06-16T15:21:26-07:00",
+      "statusHistory": [
+        {
+          "status": "novo",
+          "updatedAt": "2026-06-16T15:21:26-07:00"
+        },
+        {
+          "status": "separando",
+          "updatedAt": "2026-06-16T15:25:00-07:00"
+        }
+      ]
+    }
+  ],
+  "coupons": [
+    {
+      "id": "c1",
+      "code": "BEMVINDO20",
+      "discountValue": 20,
+      "discountType": "value",
+      "minPurchase": 150,
+      "expiresAt": "2027-06-16T23:59:59Z",
+      "active": true,
+      "tenantId": "baje"
+    },
+    {
+      "id": "c2",
+      "code": "FRETEGRATIS",
+      "discountValue": 0,
+      "discountType": "percent",
+      "minPurchase": 100,
+      "expiresAt": "2027-06-16T23:59:59Z",
+      "active": true,
+      "tenantId": "baje"
+    }
+  ],
+  "banners": [
+    {
+      "id": "b1",
+      "title": "Cupom de Boas-vindas R$ 20 OFF",
+      "imageUrl": "",
+      "active": true,
+      "tenantId": "baje"
+    },
+    {
+      "id": "b2",
+      "title": "Oferta do Dia: Frete Grátis",
+      "imageUrl": "",
+      "active": true,
+      "tenantId": "baje"
+    }
+  ]
+}

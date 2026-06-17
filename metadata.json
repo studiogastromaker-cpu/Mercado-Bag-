@@ -1,0 +1,6 @@
+{
+  "name": "Mercado Bagé",
+  "description": "SaaS de supermercados com painel administrativo multi-tenant e aplicativo de cliente integrado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
